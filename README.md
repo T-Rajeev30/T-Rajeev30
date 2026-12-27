@@ -1,85 +1,56 @@
-# Hi, I'm Rajeev Tiwari 👋
+# Rajeev Tiwari
 
-> 3rd year undergrad | Robotics • Embedded Systems • Full-Stack | GSoC 2026 Applicant @neutralinojs
+**Software engineer in Bengaluru, India. I build AI applications, backend systems and robot software.**
 
----
+I am a final-year engineering student, and I work remotely on software for cameras that record live sports games. I like projects where a mistake has a real cost: an AI agent spending money, a private patient record, a drone indoors.
 
-## 🤖 What I Actually Build
+**Open to software engineering roles** in AI, backend and robotics.
 
-I don't just do web tutorials. I build systems that run on real hardware, talk to real devices, and solve real problems.
+[rajeevtiwari30305@gmail.com](mailto:rajeevtiwari30305@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajeev-tiwari-5b45a4247/)
 
-- **Cloud-connected IoT products** — built a commercial cloud video recorder system deployed on Raspberry Pi, including the device agent, remote relay, and backend from scratch
-- **Drone software systems** — agricultural drone (E-Yantra 2025 IIT Bombay competition) and a dual-drone disaster management system for scanning, delivery, and rooftop victim detection
-- **Robotics competition winner** — 1st place at IISc Bangalore Robotics Challenge (line follower robot racing)
-- **ROS infrastructure contributor** — merged PR in osrf/rocker, the tool that powers ROS Docker containers
-- **Desktop apps** — Neutralinojs native desktop applications
+## Selected projects
 
----
+### [PayGuard](https://github.com/T-Rajeev30/RazorPay): a safety layer for AI agents that spend money
+The AI suggests a purchase. A separate rule engine allows it, denies it or asks a person, and logs why. In 145 test scenarios, none of the 85 attacks was allowed.
+**Built with:** Node.js, Express, MongoDB, Python, FastAPI, React, LLM agents
 
-## 🏆 Achievements
+### [Mini Clinical Data Platform](https://github.com/T-Rajeev30/mini-clinical-data-platform): patient data you can question without exposing anyone
+Cleans 1.9 million synthetic patient rows, then refuses any answer that could single out a person, even by combining earlier answers. [Try the live demo](https://mini-clinical-data-platform-iota.vercel.app).
+**Built with:** Python, DuckDB, SQL, FastAPI, React, pytest
 
-| Achievement | Details |
-|-------------|---------|
-| 🥇 IISc Bangalore Robotics Challenge | 1st place — Line follower robot racing |
-| 🚁 E-Yantra 2025 | IIT Bombay national robotics competition — Agricultural drone software |
-| 🔧 osrf/rocker contributor | Merged PR — Fixed Git & User extensions for non-standard home directories (+190 lines) |
-| 🎃 Hacktoberfest 2025 | Open source contributor |
+### [VaaniLens](https://github.com/T-Rajeev30/callguard-film): finds promises and deadlines in Hindi-English calls
+Turns a mixed-language phone call into a transcript, picks out commitments, deadlines and disputes, and speaks a follow-up in Hindi.
+**Built with:** TypeScript, speech-to-text, text-to-speech, Remotion
 
----
+### [CallMissed Studio](https://github.com/T-Rajeev30/callmissed-studio): AI chat, images and live voice in one web app
+The API key stays on the server and never reaches the browser. [Open the app](https://callmissed-studio-gamma.vercel.app).
+**Built with:** React, TypeScript, Express, LiveKit, Playwright
 
-## 🚀 Featured Projects
+### GPS-free indoor drone (code is private)
+A 700 g quadcopter that finds its own position indoors with a 2D LiDAR and a Raspberry Pi 4. I wrote the software in a team of three. I cut the delay from scan to position from 278 ms to 98 ms (95th percentile).
+**Built with:** Python, Linux, ArduPilot, MAVLink, LiDAR
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [disk-navigator](https://github.com/T-Rajeev30/disk-navigator) | Developer-oriented desktop file explorer using native filesystem, OS & clipboard APIs | Neutralinojs, JS |
-| [pi-agent](https://github.com/T-Rajeev30/pi-agent) | Device agent for commercial cloud video recorder — runs on Raspberry Pi, manages recording and cloud sync | Python |
-| [pi-backend](https://github.com/T-Rajeev30/pi-backend) | Backend server for the cloud video recorder product | Node.js |
-| [pi-remote-relay](https://github.com/T-Rajeev30/pi-romote-relay) | Relay service connecting Raspberry Pi devices to backend infrastructure | JS |
-| [Car-Counter-YOLO](https://github.com/T-Rajeev30/Car-Counter-YOLO-) | Real-time vehicle detection and counting using YOLO | Python, OpenCV |
-| [Disaster Management Drone](https://github.com/T-Rajeev30/Disaster_Managment_Drone) | Dual-drone system for disaster response — scanning, delivery, and rooftop victim detection | Python |
+## Experience
 
----
+- **Embedded and IoT Systems Engineer, STATCAMS** (remote, Jan 2026 to present): Node.js and MongoDB services, offline-camera monitoring, MQTT messaging and AWS S3 video upload for Raspberry Pi cameras.
+- **Freelance Software Engineer, KLLCTRS** (remote, Apr to Aug 2026): REST APIs, PostgreSQL data models and location-based search for a marketplace.
 
-## 🔌 Open Source Contributions
+## Open source and awards
 
-### osrf/rocker — Merged PR
-**Fix Git and User extensions to not assume /home directory**
-- Fixed a bug where the Git and User extensions assumed all home directories are under `/home`, breaking setups with non-standard paths
-- +190 lines changed, 10 review comments
-- Used by robotics engineers worldwide running ROS in Docker containers
+- Merged pull request in [osrf/rocker](https://github.com/osrf/rocker/pull/343), the Open Source Robotics Foundation's Docker tool: clearer checks when Docker is not working
+- Top 12 finalist, Paytm AI Hackathon 2026
+- 1st place, IISc Bengaluru Robotics Challenge 2025
+- 38th of 358 teams, NIDAR National Drone Competition
 
----
+## Skills
 
-## 🛠️ Tech Stack
+- **Languages:** Python, TypeScript, JavaScript, SQL, C++
+- **AI:** LLM agents, retrieval-augmented generation (RAG), vector search, speech-to-text, text-to-speech
+- **Backend:** Node.js, Express, FastAPI, REST APIs, WebSockets, PostgreSQL, MongoDB, Redis, DuckDB
+- **Frontend:** React, Next.js
+- **Robotics and embedded:** ROS 2, ArduPilot, MAVLink, LiDAR, Raspberry Pi, STM32, ESP32, MQTT
+- **Tools:** Linux, Docker, AWS S3, Git
 
-**Embedded & Robotics**
-- Raspberry Pi, ROS, Docker, rocker
-- C++ (line followers, DSA, robotics)
-- Drone software (ArduPilot/Mission Planner ecosystem)
+## Education
 
-**Backend & APIs**
-- Node.js, Express, REST APIs
-- Python (automation, CV, IoT agents)
-
-**Desktop & Frontend**
-- Neutralinojs (native desktop apps)
-- JavaScript, HTML, CSS
-
-**AI & Computer Vision**
-- YOLO object detection
-- OpenCV
-
----
-
-## 🎯 Currently
-
-- 🔭 Contributing to [Neutralinojs](https://neutralino.js.org/) for GSoC 2026
-- 🌱 Building on top of my commercial IoT product experience
-- 💬 Ask me about ROS Docker, Raspberry Pi systems, drone software, or Neutralinojs
-
----
-
-## 📫 Reach Me
-
-- 📧 rajeevtiwariunder100@gmail.com
-- 🐙 [@T-Rajeev30](https://github.com/T-Rajeev30)
+B.E. Electronics and Telecommunication Engineering, Sir M. Visvesvaraya Institute of Technology (VTU), Bengaluru, 2023 to 2027 (expected)
